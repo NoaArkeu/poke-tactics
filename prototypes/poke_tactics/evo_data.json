@@ -1,0 +1,527 @@
+{
+  "generation": 6,
+  "updatedAt": "2026-12-15T13:46:01+01:00",
+  "lastSummary": "为7只宝可梦分配对应正作特性，适度强化低胜率的阿勃梭鲁与玛狃拉。",
+  "speciesPassives": {
+    "0445": {
+      "id": "rough_skin",
+      "name": "粗糙皮肤",
+      "desc": "受到近战伤害时，向攻击者反弹15%的伤害。",
+      "effect": "rough_skin",
+      "params": {
+        "reflect": 0.15
+      }
+    },
+    "0136": {
+      "id": "flash_fire",
+      "name": "引火",
+      "desc": "免疫火属性招式，触发后自身火属性招式伤害提高30%。",
+      "effect": "flash_fire",
+      "params": {
+        "boost": 0.3
+      }
+    },
+    "0131": {
+      "id": "water_absorb",
+      "name": "储水",
+      "desc": "免疫水属性招式，触发时回复自身最大生命值的25%。",
+      "effect": "water_absorb",
+      "params": {
+        "heal": 0.25
+      }
+    },
+    "0135": {
+      "id": "volt_absorb",
+      "name": "蓄电",
+      "desc": "免疫电属性招式，触发时回复自身最大生命值的20%。",
+      "effect": "volt_absorb",
+      "params": {
+        "heal": 0.2
+      }
+    },
+    "0123": {
+      "id": "technician",
+      "name": "技术高手",
+      "desc": "基础威力不超过60的招式伤害提高30%。",
+      "effect": "technician",
+      "params": {
+        "maxPower": 60,
+        "boost": 0.3
+      }
+    },
+    "0257": {
+      "id": "speed_boost",
+      "name": "加速",
+      "desc": "在场期间每5秒提升8%的速度，最多叠加3层。",
+      "effect": "speed_boost",
+      "params": {
+        "interval": 5,
+        "boost": 0.08,
+        "maxStacks": 3
+      }
+    },
+    "1000": {
+      "id": "good_as_gold",
+      "name": "黄金之躯",
+      "desc": "免疫其他宝可梦对自身使用的变化招式。",
+      "effect": "good_as_gold",
+      "params": {}
+    },
+    "0330": {
+      "id": "levitate",
+      "name": "飘浮",
+      "desc": "飘浮在空中，免疫地面属性招式。",
+      "effect": "levitate",
+      "params": {}
+    },
+    "0001": {
+      "id": "overgrow",
+      "name": "茂盛",
+      "desc": "生命值降至33%及以下时，草属性招式伤害提升50%",
+      "effect": "overgrow",
+      "params": {
+        "threshold": 0.33,
+        "mult": 1.5
+      }
+    },
+    "0002": {
+      "id": "overgrow",
+      "name": "茂盛",
+      "desc": "生命值降至33%及以下时，草属性招式伤害提升50%",
+      "effect": "overgrow",
+      "params": {
+        "threshold": 0.33,
+        "mult": 1.5
+      }
+    },
+    "0003": {
+      "id": "chlorophyll",
+      "name": "叶绿素",
+      "desc": "晴天时速度提升15%",
+      "effect": "chlorophyll",
+      "params": {
+        "speedMult": 1.15
+      }
+    },
+    "0004": {
+      "id": "blaze",
+      "name": "猛火",
+      "desc": "生命值降至40%及以下时，火属性招式伤害提升50%",
+      "effect": "blaze",
+      "params": {
+        "threshold": 0.4,
+        "mult": 1.5
+      }
+    },
+    "0005": {
+      "id": "blaze",
+      "name": "猛火",
+      "desc": "生命值降至33%及以下时，火属性招式伤害提升50%",
+      "effect": "blaze",
+      "params": {
+        "threshold": 0.33,
+        "mult": 1.5
+      }
+    },
+    "0006": {
+      "id": "solar_power",
+      "name": "太阳之力",
+      "desc": "晴天时特攻提升50%，同时持续消耗自身生命值",
+      "effect": "solar_power",
+      "params": {
+        "spAtkMult": 1.5
+      }
+    },
+    "0007": {
+      "id": "torrent",
+      "name": "激流",
+      "desc": "生命值降至33%及以下时，水属性招式伤害提升50%",
+      "effect": "torrent",
+      "params": {
+        "threshold": 0.33,
+        "mult": 1.5
+      }
+    },
+    "0008": {
+      "id": "torrent",
+      "name": "激流",
+      "desc": "生命值降至40%及以下时，水属性招式伤害提升50%",
+      "effect": "torrent",
+      "params": {
+        "threshold": 0.4,
+        "mult": 1.5
+      }
+    },
+    "0009": {
+      "id": "torrent",
+      "name": "激流",
+      "desc": "生命值降至三分之一以下时，水属性招式威力提升50%。",
+      "effect": "torrent",
+      "params": {}
+    },
+    "0025": {
+      "id": "static",
+      "name": "静电",
+      "desc": "受到接触攻击时，有35%的概率使攻击者麻痹。",
+      "effect": "static",
+      "params": {
+        "chance": 0.35
+      }
+    },
+    "0034": {
+      "id": "sheer_force",
+      "name": "强行",
+      "desc": "具有追加效果的攻击招式威力提升30%，同时失去追加效果。",
+      "effect": "sheer_force",
+      "params": {}
+    },
+    "0065": {
+      "id": "magic_guard",
+      "name": "魔法防守",
+      "desc": "免疫间接伤害，仅承受攻击招式造成的直接伤害。",
+      "effect": "magic_guard",
+      "params": {}
+    },
+    "0068": {
+      "id": "no_guard",
+      "name": "无防守",
+      "desc": "自身使用的招式和以自身为目标的招式均必中。",
+      "effect": "no_guard",
+      "params": {}
+    },
+    "0091": {
+      "id": "skill_link",
+      "name": "连续攻击",
+      "desc": "使用攻击次数随机的连续招式时，始终打出最大攻击次数。",
+      "effect": "skill_link",
+      "params": {}
+    },
+    "0094": {
+      "id": "cursed_body",
+      "name": "诅咒之躯",
+      "desc": "受到攻击时，有30%的概率暂时封印攻击者使用的招式。",
+      "effect": "cursed_body",
+      "params": {
+        "chance": 0.3
+      }
+    },
+    "0121": {
+      "id": "natural_cure",
+      "name": "自然回复",
+      "desc": "撤退离场时，解除自身的异常状态。",
+      "effect": "natural_cure",
+      "params": {}
+    },
+    "0142": {
+      "id": "rock_head",
+      "name": "坚硬脑袋",
+      "desc": "免疫自身招式造成的反作用伤害",
+      "effect": "rock_head",
+      "params": {
+        "recoilReduction": 1
+      }
+    },
+    "0143": {
+      "id": "thick_fat",
+      "name": "厚脂肪",
+      "desc": "受到火与冰属性伤害降低25%",
+      "effect": "thick_fat",
+      "params": {
+        "damageReduction": 0.25
+      }
+    },
+    "0147": {
+      "id": "shed_skin",
+      "name": "蜕皮",
+      "desc": "有25%几率解除自身异常状态",
+      "effect": "shed_skin",
+      "params": {
+        "chance": 0.25
+      }
+    },
+    "0148": {
+      "id": "shed_skin",
+      "name": "蜕皮",
+      "desc": "有25%几率解除自身异常状态",
+      "effect": "shed_skin",
+      "params": {
+        "chance": 0.25
+      }
+    },
+    "0157": {
+      "id": "blaze",
+      "name": "猛火",
+      "desc": "生命值低于三分之一时，火属性伤害提升20%",
+      "effect": "blaze",
+      "params": {
+        "hpThreshold": 0.33,
+        "damageMultiplier": 1.2
+      }
+    },
+    "0160": {
+      "id": "sheer_force",
+      "name": "强行",
+      "desc": "有追加效果的招式伤害提升20%",
+      "effect": "sheer_force",
+      "params": {
+        "damageMultiplier": 1.2
+      }
+    },
+    "0181": {
+      "id": "static",
+      "name": "静电",
+      "desc": "受到近战伤害时有20%几率令攻击者麻痹",
+      "effect": "static",
+      "params": {
+        "chance": 0.2
+      }
+    },
+    "0196": {
+      "id": "magic_bounce",
+      "name": "魔法镜",
+      "desc": "反弹指向自身的异常状态与能力变化效果",
+      "effect": "magic_bounce",
+      "params": {}
+    },
+    "0197": {
+      "id": "synchronize",
+      "name": "同步",
+      "desc": "受到异常状态时有15%概率将其传给对手",
+      "effect": "synchronize",
+      "params": {
+        "chance": 0.15
+      }
+    },
+    "0212": {
+      "id": "technician",
+      "name": "技术高手",
+      "desc": "威力较低的招式伤害提高10%",
+      "effect": "technician",
+      "params": {
+        "multiplier": 1.1
+      }
+    },
+    "0214": {
+      "id": "guts",
+      "name": "毅力",
+      "desc": "陷入异常状态时攻击伤害提高15%",
+      "effect": "guts",
+      "params": {
+        "multiplier": 1.15
+      }
+    },
+    "0227": {
+      "id": "sturdy",
+      "name": "结实",
+      "desc": "受到致命伤害时有机会保留1点生命",
+      "effect": "sturdy",
+      "params": {}
+    },
+    "0254": {
+      "id": "overgrow",
+      "name": "茂盛",
+      "desc": "生命值较低时草属性招式伤害提高",
+      "effect": "overgrow",
+      "params": {}
+    },
+    "0260": {
+      "id": "torrent",
+      "name": "激流",
+      "desc": "生命值较低时水属性招式伤害提高",
+      "effect": "torrent",
+      "params": {}
+    },
+    "0282": {
+      "id": "synchronize",
+      "name": "同步",
+      "desc": "受到异常状态时有15%概率将其传给对手",
+      "effect": "synchronize",
+      "params": {
+        "chance": 0.15
+      }
+    },
+    "0306": {
+      "id": "rock_head",
+      "name": "坚硬脑袋",
+      "desc": "免疫自身招式的反冲伤害",
+      "effect": "rock_head",
+      "params": {
+        "recoilReduction": 1
+      }
+    },
+    "0359": {
+      "id": "super_luck",
+      "name": "超幸运",
+      "desc": "暴击率提高15%",
+      "effect": "super_luck",
+      "params": {
+        "critChance": 0.15
+      }
+    },
+    "0376": {
+      "id": "clear_body",
+      "name": "恒净之躯",
+      "desc": "免疫自身能力阶级下降",
+      "effect": "clear_body",
+      "params": {}
+    },
+    "0392": {
+      "id": "iron_fist",
+      "name": "铁拳",
+      "desc": "拳类招式伤害提高20%",
+      "effect": "iron_fist",
+      "params": {
+        "boost": 0.2
+      }
+    },
+    "0395": {
+      "id": "torrent",
+      "name": "激流",
+      "desc": "生命值低于三分之一时水属性招式伤害提高30%",
+      "effect": "torrent",
+      "params": {
+        "threshold": 0.33,
+        "boost": 0.3
+      }
+    },
+    "0448": {
+      "id": "inner_focus",
+      "name": "精神力",
+      "desc": "免疫畏缩",
+      "effect": "inner_focus",
+      "params": {}
+    },
+    "0461": {
+      "id": "pressure",
+      "name": "压迫感",
+      "desc": "受到攻击时使攻击者技能冷却延长0.2秒",
+      "effect": "pressure",
+      "params": {
+        "cooldownIncrease": 0.2
+      }
+    }
+  },
+  "floorAffixes": {
+    "trick_room": {
+      "name": "戏法空间",
+      "desc": "第 5 层起激活：速度越慢攻速与技能冷却越快，高速单位略减速",
+      "minFloor": 5,
+      "weight": 1.0,
+      "effect": "trick_room",
+      "mods": {
+        "trickRoom": {
+          "pivotSpeed": 95,
+          "minScale": 0.78,
+          "maxBoost": 1.45
+        }
+      }
+    },
+    "type_frenzy": {
+      "name": "属性狂潮",
+      "desc": "第 5 层起激活：属性克制伤害额外提高 25%，抵抗伤害再减免 15%",
+      "minFloor": 5,
+      "weight": 1.0,
+      "effect": "type_frenzy",
+      "mods": {
+        "superEffectiveMult": 1.25,
+        "resistMult": 0.85
+      }
+    },
+    "tailwind_gale": {
+      "name": "顺风气流",
+      "desc": "第 5 层起激活：全场移速与攻速 +20%、回能 +20%、技能冷却加速 15%",
+      "minFloor": 5,
+      "weight": 1.0,
+      "effect": "tailwind_gale",
+      "mods": {
+        "tempoMult": 1.2,
+        "chargeMult": 1.2,
+        "skillCooldownRate": 1.15
+      }
+    }
+  },
+  "extraItems": {
+    "rocky_helmet": {
+      "name": "凸凸头盔",
+      "desc": "受到近战攻击时反弹 18% 伤害（至少 8 点）",
+      "effect": "rocky_helmet",
+      "params": {
+        "reflect": 0.18,
+        "minDamage": 8
+      },
+      "color": "#d48a5b",
+      "enabled": true
+    },
+    "weakness_policy": {
+      "name": "弱点保险",
+      "desc": "首次受到克制伤害后攻击伤害提高 35%、攻速提高 15%",
+      "effect": "weakness_policy",
+      "params": {
+        "damageBoost": 1.35,
+        "tempoBoost": 1.15
+      },
+      "color": "#f472b6",
+      "enabled": true
+    }
+  },
+  "speciesTuning": {},
+  "aiTuning": {
+    "enemyRetreatEnabled": true,
+    "retreatHpThreshold": 0.3,
+    "retreatCooldownSec": 0.85,
+    "focusLowHpWeight": 90,
+    "typeAdvantageWeight": 32,
+    "avoidImmuneWeight": 2000,
+    "focusWoundedBonus": 40
+  },
+  "history": [
+    {
+      "generation": 1,
+      "at": "2026-12-15T12:20:53+01:00",
+      "summary": "为八只宝可梦配置正作特性，适度强化低胜率拉普拉斯的储水回复，限制加速叠层。",
+      "passivesCount": 8,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    },
+    {
+      "generation": 2,
+      "at": "2026-12-15T12:37:12+01:00",
+      "summary": "为八只宝可梦分配正作特性，适度增强小火龙与卡咪龟，限制妙蛙花的晴天加速幅度。",
+      "passivesCount": 16,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    },
+    {
+      "generation": 3,
+      "at": "2026-12-15T12:53:27+01:00",
+      "summary": "为八只宝可梦补齐正作特性，适度增强皮卡丘静电，胡地采用标准魔法防守。",
+      "passivesCount": 24,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    },
+    {
+      "generation": 4,
+      "at": "2026-12-15T13:12:17+01:00",
+      "summary": "为8只宝可梦补齐正作对应特性，低胜率物种获得温和的续航与伤害提升。",
+      "passivesCount": 32,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    },
+    {
+      "generation": 5,
+      "at": "2026-12-15T13:29:25+01:00",
+      "summary": "为七只宝可梦补齐对应正作特性，并为高胜率的同步效果设置较低触发率以控制强度。",
+      "passivesCount": 39,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    },
+    {
+      "generation": 6,
+      "at": "2026-12-15T13:46:01+01:00",
+      "summary": "为7只宝可梦分配对应正作特性，适度强化低胜率的阿勃梭鲁与玛狃拉。",
+      "passivesCount": 46,
+      "affixesCount": 3,
+      "extraItemsCount": 2
+    }
+  ]
+}

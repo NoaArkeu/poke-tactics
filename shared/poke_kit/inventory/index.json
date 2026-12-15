@@ -1,0 +1,2541 @@
+{
+  "repository": "PMDCollab/SpriteCollab",
+  "revision": "92ea6d78ed54674d89304af604420f63179d57be",
+  "utc": "2026-12-14T19:31:35.649149+00:00",
+  "scope": "Repository filenames and layout reference. Local imports compared against Git blob IDs.",
+  "file_counts": {
+    "AnimData.xml": 22,
+    "Walk-Anim.png": 22,
+    "Idle-Anim.png": 21,
+    "Attack-Anim.png": 22,
+    "Hurt-Anim.png": 22
+  },
+  "units": {
+    "0001": {
+      "files": {
+        "AnimData.xml": {
+          "size": 11551,
+          "git_sha": "499edd6f4b90503dd52655d5e3fc9c1bc7f2a7ba"
+        },
+        "Walk-Anim.png": {
+          "size": 12213,
+          "git_sha": "adcd27895c5ee81f2b70a36538aaebd737c7069e"
+        },
+        "Idle-Anim.png": {
+          "size": 7322,
+          "git_sha": "0615ca69b6fee5ad5c4f56e596cd830dd15d02cb"
+        },
+        "Attack-Anim.png": {
+          "size": 19578,
+          "git_sha": "eb749eb48355006f449af70272d34ba788becd89"
+        },
+        "Hurt-Anim.png": {
+          "size": 4861,
+          "git_sha": "2d759358ed40b8cc41ed568a5e2cb955749ddd6e"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 40,
+          "frame_height": 40,
+          "durations_ticks": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            66.667,
+            66.667,
+            66.667,
+            66.667,
+            66.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            40,
+            6,
+            6
+          ],
+          "durations_ms": [
+            666.667,
+            100.0,
+            100.0
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            4,
+            2,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 40,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0002": {
+      "files": {
+        "AnimData.xml": {
+          "size": 4819,
+          "git_sha": "06b3061d4ba8b5df935bacc3b3979b31283e2221"
+        },
+        "Walk-Anim.png": {
+          "size": 8168,
+          "git_sha": "0ae5df33abd550e7ddd90788526d5f8e3c814a77"
+        },
+        "Idle-Anim.png": {
+          "size": 8211,
+          "git_sha": "f7220e3a4097d13472a52e47866651b5197867a4"
+        },
+        "Attack-Anim.png": {
+          "size": 18083,
+          "git_sha": "fc6c07fbb421c2e6792ae94239b89c49ade41bc9"
+        },
+        "Hurt-Anim.png": {
+          "size": 6284,
+          "git_sha": "f44bcb1956d79b2a098b5bf54c9f26aca83a5266"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            40,
+            12,
+            12,
+            12
+          ],
+          "durations_ms": [
+            666.667,
+            200.0,
+            200.0,
+            200.0
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 64,
+          "durations_ticks": [
+            4,
+            2,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0003": {
+      "files": {
+        "AnimData.xml": {
+          "size": 4873,
+          "git_sha": "6b0f2a05acb7708bd4681b43973be26ed2dfe15a"
+        },
+        "Walk-Anim.png": {
+          "size": 11481,
+          "git_sha": "38f424bf2a614834b9494aca38edea177252ac90"
+        },
+        "Idle-Anim.png": {
+          "size": 11481,
+          "git_sha": "38f424bf2a614834b9494aca38edea177252ac90"
+        },
+        "Attack-Anim.png": {
+          "size": 31123,
+          "git_sha": "767c68ddb7bbbb9a5b4f02990e1a1ddf406d48c4"
+        },
+        "Hurt-Anim.png": {
+          "size": 7638,
+          "git_sha": "565348c938800ba7557517b5bb5e5a06d80ceb14"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "durations_ms": [
+            133.333,
+            266.667,
+            133.333,
+            266.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            30,
+            16,
+            12,
+            16
+          ],
+          "durations_ms": [
+            500.0,
+            266.667,
+            200.0,
+            266.667
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 72,
+          "durations_ticks": [
+            4,
+            2,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 48,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0004": {
+      "files": {
+        "AnimData.xml": {
+          "size": 11647,
+          "git_sha": "97c8b1501bf2e988c8dd0880aade63c19b0f683f"
+        },
+        "Walk-Anim.png": {
+          "size": 5626,
+          "git_sha": "28886396739db918b109be3b38ee0c1561bb8909"
+        },
+        "Idle-Anim.png": {
+          "size": 6423,
+          "git_sha": "2b3d135edef23ecd12e0e60923aa9560aea21b11"
+        },
+        "Attack-Anim.png": {
+          "size": 16284,
+          "git_sha": "7f18571792bd156da1c8fd18a60051c7de361026"
+        },
+        "Hurt-Anim.png": {
+          "size": 5055,
+          "git_sha": "27182c91f41e3a57fa4390a15a74828300cfd4a9"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            6,
+            8,
+            6,
+            8
+          ],
+          "durations_ms": [
+            100.0,
+            133.333,
+            100.0,
+            133.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            12,
+            8,
+            8,
+            8
+          ],
+          "durations_ms": [
+            200.0,
+            133.333,
+            133.333,
+            133.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            2,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0005": {
+      "files": {
+        "AnimData.xml": {
+          "size": 14093,
+          "git_sha": "6756834aa595fca95796a0c39175f29847effac1"
+        },
+        "Walk-Anim.png": {
+          "size": 6281,
+          "git_sha": "c40da4e5f7ed017810cbdfdbf6ff2fe021e85abc"
+        },
+        "Idle-Anim.png": {
+          "size": 10408,
+          "git_sha": "2245fbceb560e09dbf70284b47a310429a78e938"
+        },
+        "Attack-Anim.png": {
+          "size": 24379,
+          "git_sha": "de7c9be3a274ba92c7ac3f934cfca4021e7c1128"
+        },
+        "Hurt-Anim.png": {
+          "size": 5310,
+          "git_sha": "0929f16cea0ae61ed2b54829f76f45380d6e4350"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 24,
+          "frame_height": 32,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 56,
+          "durations_ticks": [
+            40,
+            2,
+            3,
+            3,
+            3,
+            2
+          ],
+          "durations_ms": [
+            666.667,
+            33.333,
+            50.0,
+            50.0,
+            50.0,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 80,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            2,
+            4,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0006": {
+      "files": {
+        "AnimData.xml": {
+          "size": 6549,
+          "git_sha": "d89dc0920fac9d731177f6124814f0ba2b259b88"
+        },
+        "Walk-Anim.png": {
+          "size": 12077,
+          "git_sha": "7580c9124fc5e223c62c98515d2ee6c0e8129f92"
+        },
+        "Idle-Anim.png": {
+          "size": 12077,
+          "git_sha": "7580c9124fc5e223c62c98515d2ee6c0e8129f92"
+        },
+        "Attack-Anim.png": {
+          "size": 37549,
+          "git_sha": "169e84b0c8b29ef343938a7b85e467489db67386"
+        },
+        "Hurt-Anim.png": {
+          "size": 7261,
+          "git_sha": "11ef4400db208301c95021abddd076db5b6c26e6"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 40,
+          "frame_height": 48,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 48,
+          "durations_ticks": [
+            15,
+            15,
+            15,
+            15
+          ],
+          "durations_ms": [
+            250.0,
+            250.0,
+            250.0,
+            250.0
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 80,
+          "frame_height": 88,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            2,
+            4,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 64,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0007": {
+      "files": {
+        "AnimData.xml": {
+          "size": 11593,
+          "git_sha": "5ae8563f15e320918ef8fc6287826baa415fb351"
+        },
+        "Walk-Anim.png": {
+          "size": 5656,
+          "git_sha": "d66d8bf5dd7caf0b9d12b819de1081932d94bf37"
+        },
+        "Idle-Anim.png": {
+          "size": 7956,
+          "git_sha": "5b944018b2e6dca8a4a34a60058519ab7ac3ecd4"
+        },
+        "Attack-Anim.png": {
+          "size": 16131,
+          "git_sha": "019bb00ec88eebf4a23fd763909551ab7a3c29a9"
+        },
+        "Hurt-Anim.png": {
+          "size": 4764,
+          "git_sha": "24e9ad66099798484428c655983d565bca6826d0"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            12,
+            8,
+            12,
+            8
+          ],
+          "durations_ms": [
+            200.0,
+            133.333,
+            200.0,
+            133.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 32,
+          "durations_ticks": [
+            30,
+            2,
+            2,
+            4,
+            4,
+            4,
+            2,
+            2
+          ],
+          "durations_ms": [
+            500.0,
+            33.333,
+            33.333,
+            66.667,
+            66.667,
+            66.667,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 40,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0008": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5502,
+          "git_sha": "5af5e7815d74851a803b7147dd38d4553027978f"
+        },
+        "Walk-Anim.png": {
+          "size": 7570,
+          "git_sha": "24782e4b8bbb9288a5168b19cb6822b780715a52"
+        },
+        "Idle-Anim.png": {
+          "size": 6085,
+          "git_sha": "dfce6c3fb9804f0ccaa6bf970f63a8e926d9fa81"
+        },
+        "Attack-Anim.png": {
+          "size": 20310,
+          "git_sha": "2ac639e8c9d051f1d95d71d281c83304c0f0e3e5"
+        },
+        "Hurt-Anim.png": {
+          "size": 5588,
+          "git_sha": "512adc61240a5a3499cec13be69f43089b937ad5"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 24,
+          "frame_height": 40,
+          "durations_ticks": [
+            40,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            666.667,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            4,
+            2,
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 48,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0009": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5585,
+          "git_sha": "b78034e87639ecd5b2946f86f307e4eb2ed347f0"
+        },
+        "Walk-Anim.png": {
+          "size": 11364,
+          "git_sha": "f54b332cf35e7808ce896b398767691e5eba9bcf"
+        },
+        "Idle-Anim.png": {
+          "size": 12987,
+          "git_sha": "7b7c9b1e200609c29fce0d4c968937b540f19c6c"
+        },
+        "Attack-Anim.png": {
+          "size": 28195,
+          "git_sha": "3b982ca36e87f162c9642e4bbe8ecc6dc67e8277"
+        },
+        "Hurt-Anim.png": {
+          "size": 3662,
+          "git_sha": "cadcf41981bfc58e901f0320205d8df124541633"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            14,
+            8,
+            14
+          ],
+          "durations_ms": [
+            133.333,
+            233.333,
+            133.333,
+            233.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 40,
+          "durations_ticks": [
+            32,
+            12,
+            4,
+            4,
+            4,
+            4,
+            4,
+            8
+          ],
+          "durations_ms": [
+            533.333,
+            200.0,
+            66.667,
+            66.667,
+            66.667,
+            66.667,
+            66.667,
+            133.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 40,
+          "frame_height": 40,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0147": {
+      "files": {
+        "AnimData.xml": {
+          "size": 8889,
+          "git_sha": "8541fe9fa2b91ac5c8c1230ca9ffefa1a2c22d48"
+        },
+        "Walk-Anim.png": {
+          "size": 8211,
+          "git_sha": "98c0d1d0af19575a4ea84e91f57c24bfd4779011"
+        },
+        "Idle-Anim.png": {
+          "size": 7097,
+          "git_sha": "77225d129613647dd43b0523e1513d545aeed39e"
+        },
+        "Attack-Anim.png": {
+          "size": 17026,
+          "git_sha": "66c33758a32ae6e419f1b7a7c6f8a48aebdc8c4a"
+        },
+        "Hurt-Anim.png": {
+          "size": 5017,
+          "git_sha": "8968ba0061422178316ff29fba1ae42036592ca1"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            10,
+            8,
+            8,
+            8,
+            8
+          ],
+          "durations_ms": [
+            166.667,
+            133.333,
+            133.333,
+            133.333,
+            133.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            10,
+            20,
+            10,
+            20
+          ],
+          "durations_ms": [
+            166.667,
+            333.333,
+            166.667,
+            333.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 80,
+          "durations_ticks": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0148": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5627,
+          "git_sha": "c115721834cd851fb4ab0aff9369e37b65c9fc04"
+        },
+        "Walk-Anim.png": {
+          "size": 17219,
+          "git_sha": "331f4757ef89fa91f05f691dd61cf44a1409c53a"
+        },
+        "Idle-Anim.png": null,
+        "Attack-Anim.png": {
+          "size": 29070,
+          "git_sha": "830ea85d1ed7c87ff5765bdbb212392a56d1d59c"
+        },
+        "Hurt-Anim.png": {
+          "size": 7313,
+          "git_sha": "515a2e0e1b72a3660dcfc420d6aefd932c191de6"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 48,
+          "frame_height": 56,
+          "durations_ticks": [
+            8,
+            6,
+            6,
+            8,
+            6,
+            6,
+            6
+          ],
+          "durations_ms": [
+            133.333,
+            100.0,
+            100.0,
+            133.333,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 48,
+          "frame_height": 56,
+          "durations_ticks": [
+            8,
+            6,
+            6,
+            8,
+            6,
+            6,
+            6
+          ],
+          "durations_ms": [
+            133.333,
+            100.0,
+            100.0,
+            133.333,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "sheet_action": "walk"
+        },
+        "attack": {
+          "frame_width": 80,
+          "frame_height": 80,
+          "durations_ticks": [
+            2,
+            6,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            100.0,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "walk",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0149": {
+      "files": {
+        "AnimData.xml": {
+          "size": 6662,
+          "git_sha": "73e6b5d13c35a2a3ea834e71e4b3e1b3b4ecc3e8"
+        },
+        "Walk-Anim.png": {
+          "size": 13408,
+          "git_sha": "79e4bc86fd8cb19459c0a22ac7b668dc01a951ee"
+        },
+        "Idle-Anim.png": {
+          "size": 18801,
+          "git_sha": "1c6e7d1b680810facf0f2179069003aa852db5f3"
+        },
+        "Attack-Anim.png": {
+          "size": 36253,
+          "git_sha": "5d6794274173c719739814d2488d0feb46756644"
+        },
+        "Hurt-Anim.png": {
+          "size": 8129,
+          "git_sha": "69eeda6d2850267f828b6b965b83f8925dea4c10"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 40,
+          "frame_height": 56,
+          "durations_ticks": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "durations_ms": [
+            133.333,
+            200.0,
+            133.333,
+            200.0
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 64,
+          "durations_ticks": [
+            40,
+            2,
+            2,
+            3,
+            3,
+            2,
+            2
+          ],
+          "durations_ms": [
+            666.667,
+            33.333,
+            33.333,
+            50.0,
+            50.0,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 80,
+          "durations_ticks": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0025": {
+      "files": {
+        "AnimData.xml": {
+          "size": 12133,
+          "git_sha": "12451f50585ec587474f94435cc75774f0c119fd"
+        },
+        "Walk-Anim.png": {
+          "size": 6437,
+          "git_sha": "d38148df7bc87ccae9dc2fa7469f8a7ae960c37b"
+        },
+        "Idle-Anim.png": {
+          "size": 8301,
+          "git_sha": "fd004dd8fd9ac50f6bc01dbe5faa7e801a12d21d"
+        },
+        "Attack-Anim.png": {
+          "size": 15636,
+          "git_sha": "100dd2175a607b6b860e621e2c39453f33ce9bb9"
+        },
+        "Hurt-Anim.png": {
+          "size": 4577,
+          "git_sha": "c299e951e8f487401f3b7041eaa6dad0e877956c"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 56,
+          "durations_ticks": [
+            40,
+            2,
+            3,
+            3,
+            3,
+            2
+          ],
+          "durations_ms": [
+            666.667,
+            33.333,
+            50.0,
+            50.0,
+            50.0,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 80,
+          "frame_height": 80,
+          "durations_ticks": [
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0094": {
+      "files": {
+        "AnimData.xml": {
+          "size": 14111,
+          "git_sha": "3e46358375057ddb66ba129cf04d2f43fc66d6a8"
+        },
+        "Walk-Anim.png": {
+          "size": 8403,
+          "git_sha": "61fd889b0ac6761e4efc9196efad82a6a9b4f07b"
+        },
+        "Idle-Anim.png": {
+          "size": 11194,
+          "git_sha": "d523d2db9406bce2379eda9d14688c0b724449df"
+        },
+        "Attack-Anim.png": {
+          "size": 22286,
+          "git_sha": "2c305ce3029559bfad9e038d5349863618c7b163"
+        },
+        "Hurt-Anim.png": {
+          "size": 5993,
+          "git_sha": "b79b5e12219c09c90c6606ae55162454130492c9"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            40,
+            4,
+            3,
+            3,
+            3,
+            3,
+            3,
+            4
+          ],
+          "durations_ms": [
+            666.667,
+            66.667,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            50.0,
+            66.667
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 80,
+          "durations_ticks": [
+            4,
+            2,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            4
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            66.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0130": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5332,
+          "git_sha": "31fc6052a2bda6baea011113ea46f6e8bb91d70f"
+        },
+        "Walk-Anim.png": {
+          "size": 45010,
+          "git_sha": "455145674f3240a2d368671bda09c3e4d61acf78"
+        },
+        "Idle-Anim.png": {
+          "size": 30991,
+          "git_sha": "5a408171c722ba0ee8244c7454570f27dcd5f1b4"
+        },
+        "Attack-Anim.png": {
+          "size": 83149,
+          "git_sha": "f9b04d8706286e3f9af6894498dc555fcf460879"
+        },
+        "Hurt-Anim.png": {
+          "size": 22981,
+          "git_sha": "efc046005eb362b01ae089ec248ace2692e42dd5"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 88,
+          "frame_height": 128,
+          "durations_ticks": [
+            10,
+            14,
+            10,
+            14
+          ],
+          "durations_ms": [
+            166.667,
+            233.333,
+            166.667,
+            233.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 72,
+          "frame_height": 128,
+          "durations_ticks": [
+            18,
+            8,
+            18,
+            8
+          ],
+          "durations_ms": [
+            300.0,
+            133.333,
+            300.0,
+            133.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 104,
+          "frame_height": 136,
+          "durations_ticks": [
+            4,
+            6,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            66.667,
+            100.0,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 72,
+          "frame_height": 120,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0143": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5239,
+          "git_sha": "43ee3d604abc67d2080f6c49637bc63e42a743bc"
+        },
+        "Walk-Anim.png": {
+          "size": 8608,
+          "git_sha": "c0fc3501975ae6f85ed50b5ddad14a1db3e7e247"
+        },
+        "Idle-Anim.png": {
+          "size": 12874,
+          "git_sha": "87964b3dd71708ad7da345418df6cd7564539cfe"
+        },
+        "Attack-Anim.png": {
+          "size": 22355,
+          "git_sha": "0ccea1b885890c289385a944c9af64e256533dd1"
+        },
+        "Hurt-Anim.png": {
+          "size": 6289,
+          "git_sha": "f34fcbf565d4fff537182bc84d50d4b7be37e359"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 48,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 64,
+          "durations_ticks": [
+            40,
+            1,
+            3,
+            4,
+            3,
+            1
+          ],
+          "durations_ms": [
+            666.667,
+            16.667,
+            50.0,
+            66.667,
+            50.0,
+            16.667
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 88,
+          "durations_ticks": [
+            2,
+            8,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            133.333,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0279": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5647,
+          "git_sha": "22c00b4a5f61155495f8e12be900d463742b0fbf"
+        },
+        "Walk-Anim.png": {
+          "size": 10951,
+          "git_sha": "489faa990d3133f4632f16d88c67985c607abce4"
+        },
+        "Idle-Anim.png": {
+          "size": 5806,
+          "git_sha": "34cd320fccdbf2d789c409c537d40ace0b4fb2ce"
+        },
+        "Attack-Anim.png": {
+          "size": 24249,
+          "git_sha": "f600413c3a0fc4b087becaf633a450da756438f4"
+        },
+        "Hurt-Anim.png": {
+          "size": 5986,
+          "git_sha": "f64b8e4c87bf5404363b8bf40c2389de848491ec"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            10,
+            4,
+            8,
+            10,
+            4,
+            8
+          ],
+          "durations_ms": [
+            166.667,
+            66.667,
+            133.333,
+            166.667,
+            66.667,
+            133.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            10,
+            10
+          ],
+          "durations_ms": [
+            166.667,
+            166.667
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 72,
+          "durations_ticks": [
+            3,
+            3,
+            3,
+            4,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            50.0,
+            50.0,
+            50.0,
+            66.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 40,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0324": {
+      "files": {
+        "AnimData.xml": {
+          "size": 6083,
+          "git_sha": "cca2b951c1560e9492cda2492863f5d09dec5771"
+        },
+        "Walk-Anim.png": {
+          "size": 8230,
+          "git_sha": "1109866ca3447ba92a8bef6633c31a0cb6d180f3"
+        },
+        "Idle-Anim.png": {
+          "size": 6484,
+          "git_sha": "93ee4b1879207c9a9066fe81915cef5949fc6b8e"
+        },
+        "Attack-Anim.png": {
+          "size": 35986,
+          "git_sha": "036e0209ca51fd56aac2330fe13ac94018013f14"
+        },
+        "Hurt-Anim.png": {
+          "size": 5935,
+          "git_sha": "872bca0cc87db14e43c0f01014bb7a217a8bfd8b"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 40,
+          "frame_height": 32,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            40,
+            20,
+            20,
+            20
+          ],
+          "durations_ms": [
+            666.667,
+            333.333,
+            333.333,
+            333.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            16.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 48,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0376": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5269,
+          "git_sha": "810e2fedf8ade7c64427fcfb07b791a6ed75015d"
+        },
+        "Walk-Anim.png": {
+          "size": 14800,
+          "git_sha": "3b955154710720cd9c811fe29bebb64016e88ac4"
+        },
+        "Idle-Anim.png": {
+          "size": 8764,
+          "git_sha": "ab39683cd47c31ff2de51adf926431c93df9d8f5"
+        },
+        "Attack-Anim.png": {
+          "size": 36477,
+          "git_sha": "86668ded6464efa493c834b1b73a87da6f8184e0"
+        },
+        "Hurt-Anim.png": {
+          "size": 9040,
+          "git_sha": "e00e2d9261c97699be923199a93abbcd5aa70030"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 48,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            14,
+            8,
+            14
+          ],
+          "durations_ms": [
+            133.333,
+            233.333,
+            133.333,
+            233.333
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 40,
+          "durations_ticks": [
+            40,
+            20
+          ],
+          "durations_ms": [
+            666.667,
+            333.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 96,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            6,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            100.0,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 64,
+          "frame_height": 40,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0448": {
+      "files": {
+        "AnimData.xml": {
+          "size": 14714,
+          "git_sha": "8681da19fb6906638e1de93e3fbd12fb8efd23e1"
+        },
+        "Walk-Anim.png": {
+          "size": 8714,
+          "git_sha": "4818743be6e5b2bab41dc9d65bd4cd43beb83199"
+        },
+        "Idle-Anim.png": {
+          "size": 14478,
+          "git_sha": "5e8b6f3cccf47545f7371b4a43ef9ae8fe92d616"
+        },
+        "Attack-Anim.png": {
+          "size": 27756,
+          "git_sha": "2d2e7c9d5d88149416b8c2e2b401476c9a23292b"
+        },
+        "Hurt-Anim.png": {
+          "size": 5557,
+          "git_sha": "42cfb778391fe226432196f7f438bf5a79ef5ace"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 48,
+          "durations_ticks": [
+            6,
+            6,
+            6,
+            6
+          ],
+          "durations_ms": [
+            100.0,
+            100.0,
+            100.0,
+            100.0
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 56,
+          "durations_ticks": [
+            40,
+            2,
+            2,
+            4,
+            2,
+            2
+          ],
+          "durations_ms": [
+            666.667,
+            33.333,
+            33.333,
+            66.667,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 40,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0080": {
+      "files": {
+        "AnimData.xml": {
+          "size": 5305,
+          "git_sha": "483237b0cfa5472edc0443d3bd6c68e6bb5e5dc4"
+        },
+        "Walk-Anim.png": {
+          "size": 9204,
+          "git_sha": "9cbe7b974ad330567009bd3ebb8f27d8fabc6d40"
+        },
+        "Idle-Anim.png": {
+          "size": 6583,
+          "git_sha": "cd0e7ebe4a2cd1676e4ef05d2004477271cff03f"
+        },
+        "Attack-Anim.png": {
+          "size": 59576,
+          "git_sha": "f1a51866c74395a822aae8ac908ceafd49a0a5e6"
+        },
+        "Hurt-Anim.png": {
+          "size": 6623,
+          "git_sha": "44217e32f8c309e58a926ade87ebcf706f856249"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 40,
+          "durations_ticks": [
+            8,
+            12,
+            8,
+            12
+          ],
+          "durations_ms": [
+            133.333,
+            200.0,
+            133.333,
+            200.0
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 40,
+          "frame_height": 40,
+          "durations_ticks": [
+            30,
+            30
+          ],
+          "durations_ms": [
+            500.0,
+            500.0
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 64,
+          "frame_height": 72,
+          "durations_ticks": [
+            6,
+            6,
+            1,
+            1,
+            1,
+            2,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2,
+            1
+          ],
+          "durations_ms": [
+            100.0,
+            100.0,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            16.667,
+            16.667,
+            16.667,
+            16.667,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            16.667
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 56,
+          "frame_height": 56,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    },
+    "0727": {
+      "files": {
+        "AnimData.xml": {
+          "size": 14653,
+          "git_sha": "bfc4a55c07b088c279cb9367cdd3ea24e1d8ad72"
+        },
+        "Walk-Anim.png": {
+          "size": 11329,
+          "git_sha": "6bc158a5315209f12341af78d2272e8cb638fa42"
+        },
+        "Idle-Anim.png": {
+          "size": 10662,
+          "git_sha": "f393f1e268bb8f4804002b6071a1c05514e6d389"
+        },
+        "Attack-Anim.png": {
+          "size": 35822,
+          "git_sha": "aa04c59ba5f737efd637735d034601bb07a7472c"
+        },
+        "Hurt-Anim.png": {
+          "size": 7551,
+          "git_sha": "1769fb4ea8de649cecdb25afc03de0863b593283"
+        }
+      },
+      "metadata": {
+        "walk": {
+          "frame_width": 32,
+          "frame_height": 48,
+          "durations_ticks": [
+            8,
+            10,
+            8,
+            10
+          ],
+          "durations_ms": [
+            133.333,
+            166.667,
+            133.333,
+            166.667
+          ],
+          "sheet_action": "walk"
+        },
+        "idle": {
+          "frame_width": 32,
+          "frame_height": 48,
+          "durations_ticks": [
+            40,
+            4,
+            4,
+            4
+          ],
+          "durations_ms": [
+            666.667,
+            66.667,
+            66.667,
+            66.667
+          ],
+          "sheet_action": "idle"
+        },
+        "attack": {
+          "frame_width": 72,
+          "frame_height": 80,
+          "durations_ticks": [
+            4,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            3,
+            1,
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "durations_ms": [
+            66.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            33.333,
+            50.0,
+            16.667,
+            16.667,
+            33.333,
+            33.333,
+            33.333,
+            33.333
+          ],
+          "sheet_action": "attack"
+        },
+        "hurt": {
+          "frame_width": 48,
+          "frame_height": 64,
+          "durations_ticks": [
+            2,
+            8
+          ],
+          "durations_ms": [
+            33.333,
+            133.333
+          ],
+          "sheet_action": "hurt"
+        }
+      },
+      "projected_sources": {
+        "walk": "walk",
+        "idle": "idle",
+        "attack": "attack",
+        "hurt": "hurt"
+      }
+    }
+  },
+  "updated_0080_utc": "2026-12-14T19:59:45.529386+00:00"
+}

@@ -1,0 +1,3132 @@
+{
+  "schema_version": 1,
+  "units": {
+    "0001": {
+      "dex_id": "0001",
+      "name_zh": "妙蛙种子",
+      "types": [
+        "草",
+        "毒"
+      ],
+      "evolves_from": null,
+      "evolves_to": [
+        "0002"
+      ],
+      "role": "远程特攻",
+      "base_stats": {
+        "hp": 45,
+        "attack": 49,
+        "defense": 49,
+        "sp_attack": 65,
+        "sp_defense": 65,
+        "speed": 45
+      },
+      "range": 142,
+      "move_speed": 158,
+      "collision_radius": 11,
+      "ability": {
+        "name": "茂盛",
+        "description": "体力低时强化草属性招式。"
+      },
+      "ultimate": "飞叶快刀",
+      "tags": [
+        "special"
+      ]
+    },
+    "0002": {
+      "dex_id": "0002",
+      "name_zh": "妙蛙草",
+      "types": [
+        "草",
+        "毒"
+      ],
+      "evolves_from": "0001",
+      "evolves_to": [
+        "0003"
+      ],
+      "role": "辅助",
+      "base_stats": {
+        "hp": 60,
+        "attack": 62,
+        "defense": 63,
+        "sp_attack": 80,
+        "sp_defense": 80,
+        "speed": 60
+      },
+      "range": 154,
+      "move_speed": 163,
+      "collision_radius": 12,
+      "ability": {
+        "name": "茂盛",
+        "description": "体力低时强化草属性招式。"
+      },
+      "ultimate": "寄生种子",
+      "tags": [
+        "special",
+        "support"
+      ]
+    },
+    "0003": {
+      "dex_id": "0003",
+      "name_zh": "妙蛙花",
+      "types": [
+        "草",
+        "毒"
+      ],
+      "evolves_from": "0002",
+      "evolves_to": [],
+      "role": "肉盾",
+      "base_stats": {
+        "hp": 80,
+        "attack": 82,
+        "defense": 83,
+        "sp_attack": 100,
+        "sp_defense": 100,
+        "speed": 80
+      },
+      "range": 158,
+      "move_speed": 147,
+      "collision_radius": 14,
+      "ability": {
+        "name": "叶绿素",
+        "description": "晴天时速度翻倍。"
+      },
+      "ultimate": "疯狂植物",
+      "tags": [
+        "special",
+        "tank"
+      ]
+    },
+    "0004": {
+      "dex_id": "0004",
+      "name_zh": "小火龙",
+      "types": [
+        "火"
+      ],
+      "evolves_from": null,
+      "evolves_to": [
+        "0005"
+      ],
+      "role": "远程特攻",
+      "base_stats": {
+        "hp": 39,
+        "attack": 52,
+        "defense": 43,
+        "sp_attack": 60,
+        "sp_defense": 50,
+        "speed": 65
+      },
+      "range": 132,
+      "move_speed": 178,
+      "collision_radius": 11,
+      "ability": {
+        "name": "猛火",
+        "description": "体力低时强化火属性招式。"
+      },
+      "ultimate": "火花",
+      "tags": [
+        "special"
+      ]
+    },
+    "0005": {
+      "dex_id": "0005",
+      "name_zh": "火恐龙",
+      "types": [
+        "火"
+      ],
+      "evolves_from": "0004",
+      "evolves_to": [
+        "0006"
+      ],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 58,
+        "attack": 64,
+        "defense": 58,
+        "sp_attack": 80,
+        "sp_defense": 65,
+        "speed": 80
+      },
+      "range": 48,
+      "move_speed": 182,
+      "collision_radius": 12,
+      "ability": {
+        "name": "猛火",
+        "description": "体力低时强化火属性招式。"
+      },
+      "ultimate": "火焰牙",
+      "tags": [
+        "physical"
+      ]
+    },
+    "0006": {
+      "dex_id": "0006",
+      "name_zh": "喷火龙",
+      "types": [
+        "火",
+        "飞行"
+      ],
+      "evolves_from": "0005",
+      "evolves_to": [],
+      "role": "远程特攻",
+      "base_stats": {
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "sp_attack": 109,
+        "sp_defense": 85,
+        "speed": 100
+      },
+      "range": 194,
+      "move_speed": 190,
+      "collision_radius": 14,
+      "ability": {
+        "name": "太阳之力",
+        "description": "晴天时提高特攻，持续消耗体力。"
+      },
+      "ultimate": "爆炸烈焰",
+      "tags": [
+        "special"
+      ]
+    },
+    "0007": {
+      "dex_id": "0007",
+      "name_zh": "杰尼龟",
+      "types": [
+        "水"
+      ],
+      "evolves_from": null,
+      "evolves_to": [
+        "0008"
+      ],
+      "role": "肉盾",
+      "base_stats": {
+        "hp": 44,
+        "attack": 48,
+        "defense": 65,
+        "sp_attack": 50,
+        "sp_defense": 64,
+        "speed": 43
+      },
+      "range": 119,
+      "move_speed": 153,
+      "collision_radius": 11,
+      "ability": {
+        "name": "激流",
+        "description": "体力低时强化水属性招式。"
+      },
+      "ultimate": "水之波动",
+      "tags": [
+        "special",
+        "tank"
+      ]
+    },
+    "0008": {
+      "dex_id": "0008",
+      "name_zh": "卡咪龟",
+      "types": [
+        "水"
+      ],
+      "evolves_from": "0007",
+      "evolves_to": [
+        "0009"
+      ],
+      "role": "辅助",
+      "base_stats": {
+        "hp": 59,
+        "attack": 63,
+        "defense": 80,
+        "sp_attack": 65,
+        "sp_defense": 80,
+        "speed": 58
+      },
+      "range": 136,
+      "move_speed": 159,
+      "collision_radius": 12,
+      "ability": {
+        "name": "激流",
+        "description": "体力低时强化水属性招式。"
+      },
+      "ultimate": "高速旋转",
+      "tags": [
+        "special",
+        "support"
+      ]
+    },
+    "0009": {
+      "dex_id": "0009",
+      "name_zh": "水箭龟",
+      "types": [
+        "水"
+      ],
+      "evolves_from": "0008",
+      "evolves_to": [],
+      "role": "肉盾",
+      "base_stats": {
+        "hp": 79,
+        "attack": 83,
+        "defense": 100,
+        "sp_attack": 85,
+        "sp_defense": 105,
+        "speed": 78
+      },
+      "range": 176,
+      "move_speed": 146,
+      "collision_radius": 14,
+      "ability": {
+        "name": "激流",
+        "description": "体力低时强化水属性招式。"
+      },
+      "ultimate": "加农水炮",
+      "tags": [
+        "special",
+        "tank"
+      ]
+    },
+    "0147": {
+      "dex_id": "0147",
+      "name_zh": "迷你龙",
+      "types": [
+        "龙"
+      ],
+      "evolves_from": null,
+      "evolves_to": [
+        "0148"
+      ],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 41,
+        "attack": 64,
+        "defense": 45,
+        "sp_attack": 50,
+        "sp_defense": 50,
+        "speed": 50
+      },
+      "range": 52,
+      "move_speed": 168,
+      "collision_radius": 11,
+      "ability": {
+        "name": "蜕皮",
+        "description": "有机会自行解除异常状态。"
+      },
+      "ultimate": "龙尾",
+      "tags": [
+        "physical"
+      ]
+    },
+    "0148": {
+      "dex_id": "0148",
+      "name_zh": "哈克龙",
+      "types": [
+        "龙"
+      ],
+      "evolves_from": "0147",
+      "evolves_to": [
+        "0149"
+      ],
+      "role": "辅助",
+      "base_stats": {
+        "hp": 61,
+        "attack": 84,
+        "defense": 65,
+        "sp_attack": 70,
+        "sp_defense": 70,
+        "speed": 70
+      },
+      "range": 138,
+      "move_speed": 175,
+      "collision_radius": 12,
+      "ability": {
+        "name": "蜕皮",
+        "description": "有机会自行解除异常状态。"
+      },
+      "ultimate": "龙之舞",
+      "tags": [
+        "physical",
+        "support"
+      ]
+    },
+    "0149": {
+      "dex_id": "0149",
+      "name_zh": "快龙",
+      "types": [
+        "龙",
+        "飞行"
+      ],
+      "evolves_from": "0148",
+      "evolves_to": [],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 91,
+        "attack": 134,
+        "defense": 95,
+        "sp_attack": 100,
+        "sp_defense": 100,
+        "speed": 80
+      },
+      "range": 57,
+      "move_speed": 176,
+      "collision_radius": 14,
+      "ability": {
+        "name": "多重鳞片",
+        "description": "体力全满时受到的伤害减半。"
+      },
+      "ultimate": "神速",
+      "tags": [
+        "physical",
+        "multiscale"
+      ]
+    },
+    "0025": {
+      "dex_id": "0025",
+      "name_zh": "皮卡丘",
+      "types": [
+        "电"
+      ],
+      "evolves_from": "0172",
+      "evolves_to": [
+        "0026"
+      ],
+      "role": "远程特攻",
+      "base_stats": {
+        "hp": 35,
+        "attack": 55,
+        "defense": 40,
+        "sp_attack": 50,
+        "sp_defense": 50,
+        "speed": 90
+      },
+      "range": 163,
+      "move_speed": 198,
+      "collision_radius": 11,
+      "ability": {
+        "name": "静电",
+        "description": "被接触时有机会使对手麻痹。"
+      },
+      "ultimate": "十万伏特",
+      "tags": [
+        "special"
+      ]
+    },
+    "0094": {
+      "dex_id": "0094",
+      "name_zh": "耿鬼",
+      "types": [
+        "幽灵",
+        "毒"
+      ],
+      "evolves_from": "0093",
+      "evolves_to": [],
+      "role": "远程特攻",
+      "base_stats": {
+        "hp": 60,
+        "attack": 65,
+        "defense": 60,
+        "sp_attack": 130,
+        "sp_defense": 75,
+        "speed": 110
+      },
+      "range": 180,
+      "move_speed": 200,
+      "collision_radius": 12,
+      "ability": {
+        "name": "诅咒之躯",
+        "description": "受击时有机会封住对方刚使用的招式。"
+      },
+      "ultimate": "暗影球",
+      "tags": [
+        "special"
+      ]
+    },
+    "0130": {
+      "dex_id": "0130",
+      "name_zh": "暴鲤龙",
+      "types": [
+        "水",
+        "飞行"
+      ],
+      "evolves_from": "0129",
+      "evolves_to": [],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 95,
+        "attack": 125,
+        "defense": 79,
+        "sp_attack": 60,
+        "sp_defense": 100,
+        "speed": 81
+      },
+      "range": 62,
+      "move_speed": 170,
+      "collision_radius": 14,
+      "ability": {
+        "name": "威吓",
+        "description": "登场时降低对方的攻击。"
+      },
+      "ultimate": "攀瀑",
+      "tags": [
+        "physical",
+        "intimidate"
+      ]
+    },
+    "0143": {
+      "dex_id": "0143",
+      "name_zh": "卡比兽",
+      "types": [
+        "一般"
+      ],
+      "evolves_from": "0446",
+      "evolves_to": [],
+      "role": "肉盾",
+      "base_stats": {
+        "hp": 160,
+        "attack": 110,
+        "defense": 65,
+        "sp_attack": 65,
+        "sp_defense": 110,
+        "speed": 30
+      },
+      "range": 50,
+      "move_speed": 120,
+      "collision_radius": 15,
+      "ability": {
+        "name": "厚脂肪",
+        "description": "减轻火和冰属性招式造成的伤害。"
+      },
+      "ultimate": "泰山压顶",
+      "tags": [
+        "physical",
+        "tank"
+      ]
+    },
+    "0279": {
+      "dex_id": "0279",
+      "name_zh": "大嘴鸥",
+      "types": [
+        "水",
+        "飞行"
+      ],
+      "evolves_from": "0278",
+      "evolves_to": [],
+      "role": "天气",
+      "base_stats": {
+        "hp": 60,
+        "attack": 50,
+        "defense": 100,
+        "sp_attack": 95,
+        "sp_defense": 70,
+        "speed": 65
+      },
+      "range": 173,
+      "move_speed": 160,
+      "collision_radius": 13,
+      "ability": {
+        "name": "降雨",
+        "description": "登场时将天气变为下雨。"
+      },
+      "ultimate": "暴风",
+      "tags": [
+        "special",
+        "rain_aura"
+      ]
+    },
+    "0324": {
+      "dex_id": "0324",
+      "name_zh": "煤炭龟",
+      "types": [
+        "火"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "role": "天气",
+      "base_stats": {
+        "hp": 70,
+        "attack": 85,
+        "defense": 140,
+        "sp_attack": 85,
+        "sp_defense": 70,
+        "speed": 20
+      },
+      "range": 148,
+      "move_speed": 116,
+      "collision_radius": 14,
+      "ability": {
+        "name": "日照",
+        "description": "登场时将天气变为晴天。"
+      },
+      "ultimate": "喷火",
+      "tags": [
+        "physical",
+        "sun_aura"
+      ]
+    },
+    "0376": {
+      "dex_id": "0376",
+      "name_zh": "巨金怪",
+      "types": [
+        "钢",
+        "超能力"
+      ],
+      "evolves_from": "0375",
+      "evolves_to": [],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 80,
+        "attack": 135,
+        "defense": 130,
+        "sp_attack": 95,
+        "sp_defense": 90,
+        "speed": 70
+      },
+      "range": 53,
+      "move_speed": 150,
+      "collision_radius": 14,
+      "ability": {
+        "name": "恒净之躯",
+        "description": "不会被对方降低能力。"
+      },
+      "ultimate": "彗星拳",
+      "tags": [
+        "physical"
+      ]
+    },
+    "0448": {
+      "dex_id": "0448",
+      "name_zh": "路卡利欧",
+      "types": [
+        "格斗",
+        "钢"
+      ],
+      "evolves_from": "0447",
+      "evolves_to": [],
+      "role": "近战物攻",
+      "base_stats": {
+        "hp": 70,
+        "attack": 110,
+        "defense": 70,
+        "sp_attack": 115,
+        "sp_defense": 70,
+        "speed": 90
+      },
+      "range": 56,
+      "move_speed": 192,
+      "collision_radius": 12,
+      "ability": {
+        "name": "精神力",
+        "description": "不会畏缩，也不受威吓影响。"
+      },
+      "ultimate": "近身战",
+      "tags": [
+        "physical"
+      ]
+    },
+    "0080": {
+      "dex_id": "0080",
+      "name_zh": "呆壳兽",
+      "types": [
+        "水",
+        "超能力"
+      ],
+      "evolves_from": "0079",
+      "evolves_to": [],
+      "role": "后排脱战高回复盾牌/辅助",
+      "base_stats": {
+        "hp": 95,
+        "attack": 75,
+        "defense": 110,
+        "sp_attack": 100,
+        "sp_defense": 80,
+        "speed": 30
+      },
+      "range": 158,
+      "move_speed": 126,
+      "collision_radius": 14,
+      "ability": {
+        "name": "再生力",
+        "description": "退场时回复最大体力的三分之一。"
+      },
+      "ultimate": "精神强念",
+      "tags": [
+        "special",
+        "tank",
+        "regenerator"
+      ]
+    },
+    "0727": {
+      "dex_id": "0727",
+      "name_zh": "炽焰咆哮虎",
+      "types": [
+        "火",
+        "恶"
+      ],
+      "evolves_from": "0726",
+      "evolves_to": [],
+      "role": "辅助",
+      "base_stats": {
+        "hp": 95,
+        "attack": 115,
+        "defense": 90,
+        "sp_attack": 80,
+        "sp_defense": 90,
+        "speed": 60
+      },
+      "range": 49,
+      "move_speed": 155,
+      "collision_radius": 14,
+      "ability": {
+        "name": "威吓",
+        "description": "登场时降低对方的攻击。"
+      },
+      "ultimate": "DD金勾臂",
+      "tags": [
+        "physical",
+        "intimidate"
+      ]
+    },
+    "0591": {
+      "dex_id": "0591",
+      "name_zh": "败露球菇",
+      "types": [
+        "草",
+        "毒"
+      ],
+      "evolves_from": "0590",
+      "evolves_to": [],
+      "role": "support",
+      "base_stats": {
+        "hp": 114,
+        "attack": 85,
+        "defense": 70,
+        "sp_attack": 85,
+        "sp_defense": 80,
+        "speed": 30
+      },
+      "range": 128,
+      "move_speed": 126,
+      "collision_radius": 14,
+      "ability": {
+        "name": "再生力",
+        "description": "退场时回复最大体力的三分之一。"
+      },
+      "ultimate": "蘑菇孢子",
+      "signature_moves": [
+        "蘑菇孢子",
+        "愤怒粉"
+      ],
+      "tags": [
+        "regenerator",
+        "spore_cc",
+        "support"
+      ]
+    },
+    "0038": {
+      "dex_id": "0038",
+      "name_zh": "九尾",
+      "types": [
+        "火"
+      ],
+      "base_stats": {
+        "hp": 73,
+        "attack": 76,
+        "defense": 75,
+        "sp_attack": 81,
+        "sp_defense": 100,
+        "speed": 100
+      },
+      "role": "天气远程特攻",
+      "tags": [
+        "sun_aura",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 174,
+      "move_speed": 180,
+      "collision_radius": 13,
+      "ability": {
+        "name": "日照",
+        "description": "晴天圈强化火招，草系加速。"
+      },
+      "ultimate": "热风",
+      "ultimate_type": "火"
+    },
+    "0059": {
+      "dex_id": "0059",
+      "name_zh": "风速狗",
+      "types": [
+        "火"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 110,
+        "defense": 80,
+        "sp_attack": 100,
+        "sp_defense": 80,
+        "speed": 95
+      },
+      "role": "近战物攻",
+      "tags": [
+        "intimidate",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 175,
+      "collision_radius": 14,
+      "ability": {
+        "name": "威吓",
+        "description": "附近敌方物攻下降 30%。"
+      },
+      "ultimate": "闪焰冲锋",
+      "ultimate_type": "火"
+    },
+    "0212": {
+      "dex_id": "0212",
+      "name_zh": "巨钳螳螂",
+      "types": [
+        "虫",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 130,
+        "defense": 100,
+        "sp_attack": 55,
+        "sp_defense": 80,
+        "speed": 65
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "physical",
+        "tank"
+      ],
+      "evolves_from": "0123",
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 145,
+      "collision_radius": 13,
+      "ability": {
+        "name": "技术高手",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "子弹拳",
+      "ultimate_type": "钢"
+    },
+    "0248": {
+      "dex_id": "0248",
+      "name_zh": "班基拉斯",
+      "types": [
+        "岩石",
+        "恶"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 134,
+        "defense": 110,
+        "sp_attack": 95,
+        "sp_defense": 100,
+        "speed": 61
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "sand_aura",
+        "physical",
+        "tank"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 141,
+      "collision_radius": 14,
+      "ability": {
+        "name": "扬沙",
+        "description": "携带沙暴，圈内岩石系特防提高。"
+      },
+      "ultimate": "岩崩",
+      "ultimate_type": "岩石"
+    },
+    "0282": {
+      "dex_id": "0282",
+      "name_zh": "沙奈朵",
+      "types": [
+        "超能力",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 68,
+        "attack": 65,
+        "defense": 65,
+        "sp_attack": 125,
+        "sp_defense": 115,
+        "speed": 80
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 169,
+      "move_speed": 160,
+      "collision_radius": 13,
+      "ability": {
+        "name": "同步",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "月亮之力",
+      "ultimate_type": "妖精"
+    },
+    "0373": {
+      "dex_id": "0373",
+      "name_zh": "暴飞龙",
+      "types": [
+        "龙",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 135,
+        "defense": 80,
+        "sp_attack": 110,
+        "sp_defense": 80,
+        "speed": 100
+      },
+      "role": "近战物攻",
+      "tags": [
+        "intimidate",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 180,
+      "collision_radius": 14,
+      "ability": {
+        "name": "威吓",
+        "description": "附近敌方物攻下降 30%。"
+      },
+      "ultimate": "逆鳞",
+      "ultimate_type": "龙"
+    },
+    "0445": {
+      "dex_id": "0445",
+      "name_zh": "烈咬陆鲨",
+      "types": [
+        "龙",
+        "地面"
+      ],
+      "base_stats": {
+        "hp": 108,
+        "attack": 130,
+        "defense": 95,
+        "sp_attack": 80,
+        "sp_defense": 85,
+        "speed": 102
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 182,
+      "collision_radius": 15,
+      "ability": {
+        "name": "粗糙皮肤",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "地震",
+      "ultimate_type": "地面"
+    },
+    "0450": {
+      "dex_id": "0450",
+      "name_zh": "河马兽",
+      "types": [
+        "地面"
+      ],
+      "base_stats": {
+        "hp": 108,
+        "attack": 112,
+        "defense": 118,
+        "sp_attack": 68,
+        "sp_defense": 72,
+        "speed": 47
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "sand_aura",
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 57,
+      "move_speed": 127,
+      "collision_radius": 15,
+      "ability": {
+        "name": "扬沙",
+        "description": "携带沙暴，圈内岩石系特防提高。"
+      },
+      "ultimate": "地震",
+      "ultimate_type": "地面"
+    },
+    "0460": {
+      "dex_id": "0460",
+      "name_zh": "暴雪王",
+      "types": [
+        "草",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 92,
+        "defense": 75,
+        "sp_attack": 92,
+        "sp_defense": 85,
+        "speed": 60
+      },
+      "role": "天气远程特攻",
+      "tags": [
+        "snow_aura",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 164,
+      "move_speed": 140,
+      "collision_radius": 14,
+      "ability": {
+        "name": "降雪",
+        "description": "携带降雪，圈内冰系防御提高。"
+      },
+      "ultimate": "暴风雪",
+      "ultimate_type": "冰"
+    },
+    "0479": {
+      "dex_id": "0479",
+      "name_zh": "洛托姆",
+      "types": [
+        "电",
+        "幽灵"
+      ],
+      "base_stats": {
+        "hp": 50,
+        "attack": 50,
+        "defense": 77,
+        "sp_attack": 95,
+        "sp_defense": 77,
+        "speed": 91
+      },
+      "role": "辅助远程特攻",
+      "tags": [
+        "special",
+        "support"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 171,
+      "move_speed": 171,
+      "collision_radius": 11,
+      "ability": {
+        "name": "飘浮",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "放电",
+      "ultimate_type": "电"
+    },
+    "0530": {
+      "dex_id": "0530",
+      "name_zh": "龙头地鼠",
+      "types": [
+        "地面",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 110,
+        "attack": 135,
+        "defense": 60,
+        "sp_attack": 50,
+        "sp_defense": 65,
+        "speed": 88
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 168,
+      "collision_radius": 15,
+      "ability": {
+        "name": "拨沙",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "直冲钻",
+      "ultimate_type": "地面"
+    },
+    "0547": {
+      "dex_id": "0547",
+      "name_zh": "风妖精",
+      "types": [
+        "草",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 67,
+        "defense": 85,
+        "sp_attack": 77,
+        "sp_defense": 75,
+        "speed": 116
+      },
+      "role": "辅助远程特攻",
+      "tags": [
+        "support",
+        "tailwind"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 178,
+      "move_speed": 196,
+      "collision_radius": 12,
+      "ability": {
+        "name": "恶作剧之心",
+        "description": "自动施放顺风，加速周围队友。"
+      },
+      "ultimate": "月亮之力",
+      "ultimate_type": "草"
+    },
+    "0635": {
+      "dex_id": "0635",
+      "name_zh": "三首恶龙",
+      "types": [
+        "恶",
+        "龙"
+      ],
+      "base_stats": {
+        "hp": 92,
+        "attack": 105,
+        "defense": 90,
+        "sp_attack": 125,
+        "sp_defense": 90,
+        "speed": 98
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 173,
+      "move_speed": 178,
+      "collision_radius": 14,
+      "ability": {
+        "name": "飘浮",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "恶之波动",
+      "ultimate_type": "恶"
+    },
+    "0637": {
+      "dex_id": "0637",
+      "name_zh": "火神蛾",
+      "types": [
+        "虫",
+        "火"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 60,
+        "defense": 65,
+        "sp_attack": 135,
+        "sp_defense": 105,
+        "speed": 100
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 174,
+      "move_speed": 180,
+      "collision_radius": 14,
+      "ability": {
+        "name": "火焰之躯",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "火之舞",
+      "ultimate_type": "火"
+    },
+    "0658": {
+      "dex_id": "0658",
+      "name_zh": "甲贺忍蛙",
+      "types": [
+        "水",
+        "恶"
+      ],
+      "base_stats": {
+        "hp": 72,
+        "attack": 95,
+        "defense": 67,
+        "sp_attack": 103,
+        "sp_defense": 71,
+        "speed": 122
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 179,
+      "move_speed": 202,
+      "collision_radius": 13,
+      "ability": {
+        "name": "激流",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "飞水手里剑",
+      "ultimate_type": "水"
+    },
+    "0681": {
+      "dex_id": "0681",
+      "name_zh": "坚盾剑怪",
+      "types": [
+        "钢",
+        "幽灵"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 110,
+        "defense": 120,
+        "sp_attack": 110,
+        "sp_defense": 120,
+        "speed": 60
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 140,
+      "collision_radius": 12,
+      "ability": {
+        "name": "战斗切换",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "铁头",
+      "ultimate_type": "钢"
+    },
+    "0778": {
+      "dex_id": "0778",
+      "name_zh": "谜拟Q",
+      "types": [
+        "幽灵",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 55,
+        "attack": 90,
+        "defense": 80,
+        "sp_attack": 50,
+        "sp_defense": 105,
+        "speed": 96
+      },
+      "role": "近战物攻",
+      "tags": [
+        "disguise",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 176,
+      "collision_radius": 12,
+      "ability": {
+        "name": "画皮",
+        "description": "画皮抵消第一次有效命中。"
+      },
+      "ultimate": "暗影爪",
+      "ultimate_type": "幽灵"
+    },
+    "0812": {
+      "dex_id": "0812",
+      "name_zh": "轰擂金刚猩",
+      "types": [
+        "草"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 125,
+        "defense": 90,
+        "sp_attack": 60,
+        "sp_defense": 70,
+        "speed": 85
+      },
+      "role": "天气近战物攻",
+      "tags": [
+        "grassy_aura",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 165,
+      "collision_radius": 14,
+      "ability": {
+        "name": "青草制造者",
+        "description": "青草场地持续回复体力并增强草招。"
+      },
+      "ultimate": "鼓击",
+      "ultimate_type": "草"
+    },
+    "0823": {
+      "dex_id": "0823",
+      "name_zh": "钢铠鸦",
+      "types": [
+        "飞行",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 98,
+        "attack": 87,
+        "defense": 105,
+        "sp_attack": 53,
+        "sp_defense": 85,
+        "speed": 67
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 147,
+      "collision_radius": 14,
+      "ability": {
+        "name": "镜甲",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "勇鸟猛攻",
+      "ultimate_type": "飞行"
+    },
+    "0887": {
+      "dex_id": "0887",
+      "name_zh": "多龙巴鲁托",
+      "types": [
+        "龙",
+        "幽灵"
+      ],
+      "base_stats": {
+        "hp": 88,
+        "attack": 120,
+        "defense": 75,
+        "sp_attack": 100,
+        "sp_defense": 75,
+        "speed": 142
+      },
+      "role": "远程物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 184,
+      "move_speed": 222,
+      "collision_radius": 14,
+      "ability": {
+        "name": "穿透",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "龙箭",
+      "ultimate_type": "龙"
+    },
+    "0903": {
+      "dex_id": "0903",
+      "name_zh": "大狃拉",
+      "types": [
+        "格斗",
+        "毒"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 130,
+        "defense": 60,
+        "sp_attack": 40,
+        "sp_defense": 80,
+        "speed": 120
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 62,
+      "move_speed": 200,
+      "collision_radius": 13,
+      "ability": {
+        "name": "轻装",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "克命爪",
+      "ultimate_type": "毒"
+    },
+    "0977": {
+      "dex_id": "0977",
+      "name_zh": "吃吼霸",
+      "types": [
+        "水"
+      ],
+      "base_stats": {
+        "hp": 150,
+        "attack": 100,
+        "defense": 115,
+        "sp_attack": 65,
+        "sp_defense": 65,
+        "speed": 35
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 56,
+      "move_speed": 115,
+      "collision_radius": 17,
+      "ability": {
+        "name": "纯朴",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "波动冲",
+      "ultimate_type": "水"
+    },
+    "0983": {
+      "dex_id": "0983",
+      "name_zh": "仆刀将军",
+      "types": [
+        "恶",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 135,
+        "defense": 120,
+        "sp_attack": 60,
+        "sp_defense": 85,
+        "speed": 50
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "physical",
+        "tank"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 57,
+      "move_speed": 130,
+      "collision_radius": 14,
+      "ability": {
+        "name": "大将",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "仆刀",
+      "ultimate_type": "恶"
+    },
+    "0998": {
+      "dex_id": "0998",
+      "name_zh": "戟脊龙",
+      "types": [
+        "龙",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 115,
+        "attack": 145,
+        "defense": 92,
+        "sp_attack": 75,
+        "sp_defense": 86,
+        "speed": 87
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 167,
+      "collision_radius": 15,
+      "ability": {
+        "name": "热交换",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "巨剑突击",
+      "ultimate_type": "龙"
+    },
+    "1000": {
+      "dex_id": "1000",
+      "name_zh": "赛富豪",
+      "types": [
+        "钢",
+        "幽灵"
+      ],
+      "base_stats": {
+        "hp": 87,
+        "attack": 60,
+        "defense": 95,
+        "sp_attack": 133,
+        "sp_defense": 91,
+        "speed": 84
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 170,
+      "move_speed": 164,
+      "collision_radius": 14,
+      "ability": {
+        "name": "黄金之躯",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "淘金潮",
+      "ultimate_type": "钢"
+    },
+    "0018": {
+      "dex_id": "0018",
+      "name_zh": "大比鸟",
+      "types": [
+        "一般",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 83,
+        "attack": 80,
+        "defense": 75,
+        "sp_attack": 70,
+        "sp_defense": 70,
+        "speed": 101
+      },
+      "role": "近战物攻",
+      "tags": [
+        "tailwind",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 181,
+      "collision_radius": 13,
+      "ability": {
+        "name": "锐利目光",
+        "description": "自动施放顺风，加速周围队友。"
+      },
+      "ultimate": "勇鸟猛攻",
+      "ultimate_type": "飞行"
+    },
+    "0034": {
+      "dex_id": "0034",
+      "name_zh": "尼多王",
+      "types": [
+        "毒",
+        "地面"
+      ],
+      "base_stats": {
+        "hp": 81,
+        "attack": 102,
+        "defense": 77,
+        "sp_attack": 85,
+        "sp_defense": 75,
+        "speed": 85
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 170,
+      "move_speed": 165,
+      "collision_radius": 13,
+      "ability": {
+        "name": "强行",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "大地之力",
+      "ultimate_type": "地面"
+    },
+    "0065": {
+      "dex_id": "0065",
+      "name_zh": "胡地",
+      "types": [
+        "超能力"
+      ],
+      "base_stats": {
+        "hp": 55,
+        "attack": 50,
+        "defense": 45,
+        "sp_attack": 135,
+        "sp_defense": 95,
+        "speed": 120
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 179,
+      "move_speed": 200,
+      "collision_radius": 12,
+      "ability": {
+        "name": "魔法防守",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "精神强念",
+      "ultimate_type": "超能力"
+    },
+    "0068": {
+      "dex_id": "0068",
+      "name_zh": "怪力",
+      "types": [
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 130,
+        "defense": 80,
+        "sp_attack": 65,
+        "sp_defense": 85,
+        "speed": 55
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 57,
+      "move_speed": 135,
+      "collision_radius": 14,
+      "ability": {
+        "name": "无防守",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "爆裂拳",
+      "ultimate_type": "格斗"
+    },
+    "0091": {
+      "dex_id": "0091",
+      "name_zh": "刺甲贝",
+      "types": [
+        "水",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 50,
+        "attack": 95,
+        "defense": 180,
+        "sp_attack": 85,
+        "sp_defense": 45,
+        "speed": 70
+      },
+      "role": "重装远程物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 166,
+      "move_speed": 150,
+      "collision_radius": 11,
+      "ability": {
+        "name": "连续攻击",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "冰锥",
+      "ultimate_type": "冰"
+    },
+    "0121": {
+      "dex_id": "0121",
+      "name_zh": "宝石海星",
+      "types": [
+        "水",
+        "超能力"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 75,
+        "defense": 85,
+        "sp_attack": 100,
+        "sp_defense": 85,
+        "speed": 115
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 177,
+      "move_speed": 195,
+      "collision_radius": 12,
+      "ability": {
+        "name": "自然回复",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "水炮",
+      "ultimate_type": "水"
+    },
+    "0123": {
+      "dex_id": "0123",
+      "name_zh": "飞天螳螂",
+      "types": [
+        "虫",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 110,
+        "defense": 80,
+        "sp_attack": 55,
+        "sp_defense": 80,
+        "speed": 105
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [
+        "0212"
+      ],
+      "range": 61,
+      "move_speed": 185,
+      "collision_radius": 13,
+      "ability": {
+        "name": "技术高手",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "十字剪",
+      "ultimate_type": "虫"
+    },
+    "0131": {
+      "dex_id": "0131",
+      "name_zh": "拉普拉斯",
+      "types": [
+        "水",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 85,
+        "defense": 80,
+        "sp_attack": 85,
+        "sp_defense": 95,
+        "speed": 60
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 164,
+      "move_speed": 140,
+      "collision_radius": 16,
+      "ability": {
+        "name": "储水",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "冰冻光束",
+      "ultimate_type": "冰"
+    },
+    "0134": {
+      "dex_id": "0134",
+      "name_zh": "水伊布",
+      "types": [
+        "水"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 65,
+        "defense": 60,
+        "sp_attack": 110,
+        "sp_defense": 95,
+        "speed": 65
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special",
+        "regenerator"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 165,
+      "move_speed": 145,
+      "collision_radius": 16,
+      "ability": {
+        "name": "储水",
+        "description": "退到脱战区后快速回复。"
+      },
+      "ultimate": "浊流",
+      "ultimate_type": "水"
+    },
+    "0135": {
+      "dex_id": "0135",
+      "name_zh": "雷伊布",
+      "types": [
+        "电"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 60,
+        "sp_attack": 110,
+        "sp_defense": 95,
+        "speed": 130
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 181,
+      "move_speed": 210,
+      "collision_radius": 12,
+      "ability": {
+        "name": "蓄电",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "打雷",
+      "ultimate_type": "电"
+    },
+    "0136": {
+      "dex_id": "0136",
+      "name_zh": "火伊布",
+      "types": [
+        "火"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 130,
+        "defense": 60,
+        "sp_attack": 95,
+        "sp_defense": 110,
+        "speed": 65
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 145,
+      "collision_radius": 12,
+      "ability": {
+        "name": "引火",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "闪焰冲锋",
+      "ultimate_type": "火"
+    },
+    "0142": {
+      "dex_id": "0142",
+      "name_zh": "化石翼龙",
+      "types": [
+        "岩石",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 105,
+        "defense": 65,
+        "sp_attack": 60,
+        "sp_defense": 75,
+        "speed": 130
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 63,
+      "move_speed": 210,
+      "collision_radius": 13,
+      "ability": {
+        "name": "坚硬脑袋",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "岩崩",
+      "ultimate_type": "岩石"
+    },
+    "0157": {
+      "dex_id": "0157",
+      "name_zh": "火爆兽",
+      "types": [
+        "火"
+      ],
+      "base_stats": {
+        "hp": 78,
+        "attack": 84,
+        "defense": 78,
+        "sp_attack": 109,
+        "sp_defense": 85,
+        "speed": 100
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 174,
+      "move_speed": 180,
+      "collision_radius": 13,
+      "ability": {
+        "name": "猛火",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "喷火",
+      "ultimate_type": "火"
+    },
+    "0160": {
+      "dex_id": "0160",
+      "name_zh": "大力鳄",
+      "types": [
+        "水"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 105,
+        "defense": 100,
+        "sp_attack": 79,
+        "sp_defense": 83,
+        "speed": 78
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 158,
+      "collision_radius": 14,
+      "ability": {
+        "name": "强行",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "水流裂破",
+      "ultimate_type": "水"
+    },
+    "0169": {
+      "dex_id": "0169",
+      "name_zh": "叉字蝠",
+      "types": [
+        "毒",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 90,
+        "defense": 80,
+        "sp_attack": 70,
+        "sp_defense": 80,
+        "speed": 130
+      },
+      "role": "近战物攻",
+      "tags": [
+        "tailwind",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 63,
+      "move_speed": 210,
+      "collision_radius": 14,
+      "ability": {
+        "name": "精神力",
+        "description": "自动施放顺风，加速周围队友。"
+      },
+      "ultimate": "交叉毒刃",
+      "ultimate_type": "毒"
+    },
+    "0181": {
+      "dex_id": "0181",
+      "name_zh": "电龙",
+      "types": [
+        "电"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 75,
+        "defense": 85,
+        "sp_attack": 115,
+        "sp_defense": 90,
+        "speed": 55
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 162,
+      "move_speed": 135,
+      "collision_radius": 14,
+      "ability": {
+        "name": "静电",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "打雷",
+      "ultimate_type": "电"
+    },
+    "0196": {
+      "dex_id": "0196",
+      "name_zh": "太阳伊布",
+      "types": [
+        "超能力"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 65,
+        "defense": 60,
+        "sp_attack": 130,
+        "sp_defense": 95,
+        "speed": 110
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 176,
+      "move_speed": 190,
+      "collision_radius": 12,
+      "ability": {
+        "name": "魔法镜",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "精神强念",
+      "ultimate_type": "超能力"
+    },
+    "0197": {
+      "dex_id": "0197",
+      "name_zh": "月亮伊布",
+      "types": [
+        "恶"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 65,
+        "defense": 110,
+        "sp_attack": 60,
+        "sp_defense": 130,
+        "speed": 65
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "support"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 145,
+      "collision_radius": 14,
+      "ability": {
+        "name": "同步",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "欺诈",
+      "ultimate_type": "恶"
+    },
+    "0214": {
+      "dex_id": "0214",
+      "name_zh": "赫拉克罗斯",
+      "types": [
+        "虫",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 125,
+        "defense": 75,
+        "sp_attack": 40,
+        "sp_defense": 95,
+        "speed": 85
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 165,
+      "collision_radius": 13,
+      "ability": {
+        "name": "毅力",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "超级角击",
+      "ultimate_type": "虫"
+    },
+    "0227": {
+      "dex_id": "0227",
+      "name_zh": "盔甲鸟",
+      "types": [
+        "钢",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 80,
+        "defense": 140,
+        "sp_attack": 40,
+        "sp_defense": 70,
+        "speed": 70
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 150,
+      "collision_radius": 12,
+      "ability": {
+        "name": "结实",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "钢翼",
+      "ultimate_type": "钢"
+    },
+    "0254": {
+      "dex_id": "0254",
+      "name_zh": "蜥蜴王",
+      "types": [
+        "草"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 85,
+        "defense": 65,
+        "sp_attack": 105,
+        "sp_defense": 85,
+        "speed": 120
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 179,
+      "move_speed": 200,
+      "collision_radius": 13,
+      "ability": {
+        "name": "茂盛",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "飞叶风暴",
+      "ultimate_type": "草"
+    },
+    "0257": {
+      "dex_id": "0257",
+      "name_zh": "火焰鸡",
+      "types": [
+        "火",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 70,
+        "sp_attack": 110,
+        "sp_defense": 70,
+        "speed": 80
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 160,
+      "collision_radius": 13,
+      "ability": {
+        "name": "加速",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "火焰踢",
+      "ultimate_type": "火"
+    },
+    "0260": {
+      "dex_id": "0260",
+      "name_zh": "巨沼怪",
+      "types": [
+        "水",
+        "地面"
+      ],
+      "base_stats": {
+        "hp": 100,
+        "attack": 110,
+        "defense": 90,
+        "sp_attack": 85,
+        "sp_defense": 90,
+        "speed": 60
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 140,
+      "collision_radius": 14,
+      "ability": {
+        "name": "激流",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "地震",
+      "ultimate_type": "地面"
+    },
+    "0286": {
+      "dex_id": "0286",
+      "name_zh": "斗笠菇",
+      "types": [
+        "草",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 130,
+        "defense": 80,
+        "sp_attack": 60,
+        "sp_defense": 60,
+        "speed": 70
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical",
+        "spore_cc"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 150,
+      "collision_radius": 12,
+      "ability": {
+        "name": "技术高手",
+        "description": "自动释放寄生种子。"
+      },
+      "ultimate": "种子机关枪",
+      "ultimate_type": "草"
+    },
+    "0306": {
+      "dex_id": "0306",
+      "name_zh": "波士可多拉",
+      "types": [
+        "钢",
+        "岩石"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 110,
+        "defense": 180,
+        "sp_attack": 60,
+        "sp_defense": 60,
+        "speed": 50
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 57,
+      "move_speed": 130,
+      "collision_radius": 13,
+      "ability": {
+        "name": "坚硬脑袋",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "重磅冲撞",
+      "ultimate_type": "钢"
+    },
+    "0330": {
+      "dex_id": "0330",
+      "name_zh": "沙漠蜻蜓",
+      "types": [
+        "地面",
+        "龙"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 100,
+        "defense": 80,
+        "sp_attack": 80,
+        "sp_defense": 80,
+        "speed": 100
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 180,
+      "collision_radius": 13,
+      "ability": {
+        "name": "飘浮",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "地震",
+      "ultimate_type": "地面"
+    },
+    "0350": {
+      "dex_id": "0350",
+      "name_zh": "美纳斯",
+      "types": [
+        "水"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 60,
+        "defense": 79,
+        "sp_attack": 100,
+        "sp_defense": 125,
+        "speed": 81
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special",
+        "regenerator"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 169,
+      "move_speed": 161,
+      "collision_radius": 14,
+      "ability": {
+        "name": "神奇鳞片",
+        "description": "退到脱战区后快速回复。"
+      },
+      "ultimate": "水炮",
+      "ultimate_type": "水"
+    },
+    "0359": {
+      "dex_id": "0359",
+      "name_zh": "阿勃梭鲁",
+      "types": [
+        "恶"
+      ],
+      "base_stats": {
+        "hp": 65,
+        "attack": 130,
+        "defense": 60,
+        "sp_attack": 75,
+        "sp_defense": 60,
+        "speed": 75
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 155,
+      "collision_radius": 12,
+      "ability": {
+        "name": "超幸运",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "暗袭要害",
+      "ultimate_type": "恶"
+    },
+    "0392": {
+      "dex_id": "0392",
+      "name_zh": "烈焰猴",
+      "types": [
+        "火",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 76,
+        "attack": 104,
+        "defense": 71,
+        "sp_attack": 104,
+        "sp_defense": 71,
+        "speed": 108
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 188,
+      "collision_radius": 13,
+      "ability": {
+        "name": "铁拳",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "闪焰冲锋",
+      "ultimate_type": "火"
+    },
+    "0395": {
+      "dex_id": "0395",
+      "name_zh": "帝王拿波",
+      "types": [
+        "水",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 84,
+        "attack": 86,
+        "defense": 88,
+        "sp_attack": 111,
+        "sp_defense": 101,
+        "speed": 60
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 164,
+      "move_speed": 140,
+      "collision_radius": 13,
+      "ability": {
+        "name": "激流",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "加农水炮",
+      "ultimate_type": "水"
+    },
+    "0398": {
+      "dex_id": "0398",
+      "name_zh": "姆克鹰",
+      "types": [
+        "一般",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 120,
+        "defense": 70,
+        "sp_attack": 50,
+        "sp_defense": 60,
+        "speed": 100
+      },
+      "role": "近战物攻",
+      "tags": [
+        "intimidate",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 61,
+      "move_speed": 180,
+      "collision_radius": 14,
+      "ability": {
+        "name": "威吓",
+        "description": "附近敌方物攻下降 30%。"
+      },
+      "ultimate": "勇鸟猛攻",
+      "ultimate_type": "飞行"
+    },
+    "0405": {
+      "dex_id": "0405",
+      "name_zh": "伦琴猫",
+      "types": [
+        "电"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 79,
+        "sp_attack": 95,
+        "sp_defense": 79,
+        "speed": 70
+      },
+      "role": "近战物攻",
+      "tags": [
+        "intimidate",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 59,
+      "move_speed": 150,
+      "collision_radius": 13,
+      "ability": {
+        "name": "威吓",
+        "description": "附近敌方物攻下降 30%。"
+      },
+      "ultimate": "疯狂伏特",
+      "ultimate_type": "电"
+    },
+    "0461": {
+      "dex_id": "0461",
+      "name_zh": "玛狃拉",
+      "types": [
+        "恶",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 120,
+        "defense": 65,
+        "sp_attack": 45,
+        "sp_defense": 85,
+        "speed": 125
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 62,
+      "move_speed": 205,
+      "collision_radius": 13,
+      "ability": {
+        "name": "压迫感",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "冰柱坠击",
+      "ultimate_type": "恶"
+    },
+    "0462": {
+      "dex_id": "0462",
+      "name_zh": "自爆磁怪",
+      "types": [
+        "电",
+        "钢"
+      ],
+      "base_stats": {
+        "hp": 70,
+        "attack": 70,
+        "defense": 115,
+        "sp_attack": 130,
+        "sp_defense": 90,
+        "speed": 60
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 164,
+      "move_speed": 140,
+      "collision_radius": 13,
+      "ability": {
+        "name": "磁力",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "电磁炮",
+      "ultimate_type": "电"
+    },
+    "0468": {
+      "dex_id": "0468",
+      "name_zh": "波克基斯",
+      "types": [
+        "妖精",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 50,
+        "defense": 95,
+        "sp_attack": 120,
+        "sp_defense": 115,
+        "speed": 80
+      },
+      "role": "辅助远程特攻",
+      "tags": [
+        "support",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 169,
+      "move_speed": 160,
+      "collision_radius": 14,
+      "ability": {
+        "name": "天恩",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "魔法闪耀",
+      "ultimate_type": "妖精"
+    },
+    "0472": {
+      "dex_id": "0472",
+      "name_zh": "天蝎王",
+      "types": [
+        "地面",
+        "飞行"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 95,
+        "defense": 125,
+        "sp_attack": 45,
+        "sp_defense": 75,
+        "speed": 95
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical",
+        "regenerator"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 175,
+      "collision_radius": 13,
+      "ability": {
+        "name": "毒疗",
+        "description": "退到脱战区后快速回复。"
+      },
+      "ultimate": "地震",
+      "ultimate_type": "地面"
+    },
+    "0571": {
+      "dex_id": "0571",
+      "name_zh": "索罗亚克",
+      "types": [
+        "恶"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 105,
+        "defense": 60,
+        "sp_attack": 120,
+        "sp_defense": 60,
+        "speed": 105
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 175,
+      "move_speed": 185,
+      "collision_radius": 12,
+      "ability": {
+        "name": "幻觉",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "暗黑爆破",
+      "ultimate_type": "恶"
+    },
+    "0609": {
+      "dex_id": "0609",
+      "name_zh": "水晶灯火灵",
+      "types": [
+        "幽灵",
+        "火"
+      ],
+      "base_stats": {
+        "hp": 60,
+        "attack": 55,
+        "defense": 90,
+        "sp_attack": 145,
+        "sp_defense": 90,
+        "speed": 80
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 169,
+      "move_speed": 160,
+      "collision_radius": 12,
+      "ability": {
+        "name": "引火",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "暗影球",
+      "ultimate_type": "幽灵"
+    },
+    "0612": {
+      "dex_id": "0612",
+      "name_zh": "双斧战龙",
+      "types": [
+        "龙"
+      ],
+      "base_stats": {
+        "hp": 76,
+        "attack": 147,
+        "defense": 90,
+        "sp_attack": 60,
+        "sp_defense": 70,
+        "speed": 97
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 177,
+      "collision_radius": 13,
+      "ability": {
+        "name": "破格",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "逆鳞",
+      "ultimate_type": "龙"
+    },
+    "0700": {
+      "dex_id": "0700",
+      "name_zh": "仙子伊布",
+      "types": [
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 65,
+        "defense": 65,
+        "sp_attack": 110,
+        "sp_defense": 130,
+        "speed": 60
+      },
+      "role": "辅助远程特攻",
+      "tags": [
+        "support",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 164,
+      "move_speed": 140,
+      "collision_radius": 14,
+      "ability": {
+        "name": "妖精皮肤",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "月亮之力",
+      "ultimate_type": "妖精"
+    },
+    "0706": {
+      "dex_id": "0706",
+      "name_zh": "黏美龙",
+      "types": [
+        "龙"
+      ],
+      "base_stats": {
+        "hp": 90,
+        "attack": 100,
+        "defense": 70,
+        "sp_attack": 110,
+        "sp_defense": 150,
+        "speed": 80
+      },
+      "role": "重装远程特攻",
+      "tags": [
+        "tank",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 169,
+      "move_speed": 160,
+      "collision_radius": 14,
+      "ability": {
+        "name": "食草",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "龙之波动",
+      "ultimate_type": "龙"
+    },
+    "0715": {
+      "dex_id": "0715",
+      "name_zh": "音波龙",
+      "types": [
+        "飞行",
+        "龙"
+      ],
+      "base_stats": {
+        "hp": 85,
+        "attack": 70,
+        "defense": 80,
+        "sp_attack": 97,
+        "sp_defense": 80,
+        "speed": 123
+      },
+      "role": "远程特攻",
+      "tags": [
+        "tailwind",
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 179,
+      "move_speed": 203,
+      "collision_radius": 14,
+      "ability": {
+        "name": "穿透",
+        "description": "自动施放顺风，加速周围队友。"
+      },
+      "ultimate": "暴风",
+      "ultimate_type": "飞行"
+    },
+    "0748": {
+      "dex_id": "0748",
+      "name_zh": "超坏星",
+      "types": [
+        "毒",
+        "水"
+      ],
+      "base_stats": {
+        "hp": 50,
+        "attack": 63,
+        "defense": 152,
+        "sp_attack": 53,
+        "sp_defense": 142,
+        "speed": 35
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "regenerator"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 56,
+      "move_speed": 115,
+      "collision_radius": 11,
+      "ability": {
+        "name": "再生力",
+        "description": "退到脱战区后快速回复。"
+      },
+      "ultimate": "毒击",
+      "ultimate_type": "毒"
+    },
+    "0784": {
+      "dex_id": "0784",
+      "name_zh": "杖尾鳞甲龙",
+      "types": [
+        "龙",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 75,
+        "attack": 110,
+        "defense": 125,
+        "sp_attack": 100,
+        "sp_defense": 105,
+        "speed": 85
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 165,
+      "collision_radius": 13,
+      "ability": {
+        "name": "防弹",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "鳞片噪音",
+      "ultimate_type": "龙"
+    },
+    "0815": {
+      "dex_id": "0815",
+      "name_zh": "闪焰王牌",
+      "types": [
+        "火"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 116,
+        "defense": 75,
+        "sp_attack": 65,
+        "sp_defense": 75,
+        "speed": 119
+      },
+      "role": "远程物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 178,
+      "move_speed": 199,
+      "collision_radius": 13,
+      "ability": {
+        "name": "自由者",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "火焰球",
+      "ultimate_type": "火"
+    },
+    "0858": {
+      "dex_id": "0858",
+      "name_zh": "布莉姆温",
+      "types": [
+        "超能力",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 57,
+        "attack": 90,
+        "defense": 95,
+        "sp_attack": 136,
+        "sp_defense": 103,
+        "speed": 29
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 156,
+      "move_speed": 109,
+      "collision_radius": 12,
+      "ability": {
+        "name": "魔法镜",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "精神强念",
+      "ultimate_type": "超能力"
+    },
+    "0861": {
+      "dex_id": "0861",
+      "name_zh": "长毛巨魔",
+      "types": [
+        "恶",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 95,
+        "attack": 120,
+        "defense": 65,
+        "sp_attack": 95,
+        "sp_defense": 75,
+        "speed": 60
+      },
+      "role": "辅助近战物攻",
+      "tags": [
+        "support",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 58,
+      "move_speed": 140,
+      "collision_radius": 14,
+      "ability": {
+        "name": "恶作剧之心",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "灵魂冲击",
+      "ultimate_type": "恶"
+    },
+    "0901": {
+      "dex_id": "0901",
+      "name_zh": "月月熊",
+      "types": [
+        "地面",
+        "一般"
+      ],
+      "base_stats": {
+        "hp": 130,
+        "attack": 140,
+        "defense": 105,
+        "sp_attack": 45,
+        "sp_defense": 80,
+        "speed": 50
+      },
+      "role": "重装近战物攻",
+      "tags": [
+        "tank",
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 57,
+      "move_speed": 130,
+      "collision_radius": 16,
+      "ability": {
+        "name": "毅力",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "突飞猛扑",
+      "ultimate_type": "地面"
+    },
+    "0979": {
+      "dex_id": "0979",
+      "name_zh": "弃世猴",
+      "types": [
+        "格斗",
+        "幽灵"
+      ],
+      "base_stats": {
+        "hp": 110,
+        "attack": 115,
+        "defense": 80,
+        "sp_attack": 50,
+        "sp_defense": 90,
+        "speed": 90
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 60,
+      "move_speed": 170,
+      "collision_radius": 15,
+      "ability": {
+        "name": "不服输",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "愤怒之拳",
+      "ultimate_type": "幽灵"
+    },
+    "0987": {
+      "dex_id": "0987",
+      "name_zh": "振翼发",
+      "types": [
+        "幽灵",
+        "妖精"
+      ],
+      "base_stats": {
+        "hp": 55,
+        "attack": 55,
+        "defense": 55,
+        "sp_attack": 135,
+        "sp_defense": 135,
+        "speed": 135
+      },
+      "role": "远程特攻",
+      "tags": [
+        "special"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 182,
+      "move_speed": 215,
+      "collision_radius": 12,
+      "ability": {
+        "name": "古代活性",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "暗影球",
+      "ultimate_type": "幽灵"
+    },
+    "1002": {
+      "dex_id": "1002",
+      "name_zh": "古剑豹",
+      "types": [
+        "恶",
+        "冰"
+      ],
+      "base_stats": {
+        "hp": 80,
+        "attack": 120,
+        "defense": 80,
+        "sp_attack": 90,
+        "sp_defense": 65,
+        "speed": 135
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 63,
+      "move_speed": 215,
+      "collision_radius": 13,
+      "ability": {
+        "name": "灾祸之剑",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "冰柱坠击",
+      "ultimate_type": "恶"
+    },
+    "1006": {
+      "dex_id": "1006",
+      "name_zh": "铁武者",
+      "types": [
+        "妖精",
+        "格斗"
+      ],
+      "base_stats": {
+        "hp": 74,
+        "attack": 130,
+        "defense": 90,
+        "sp_attack": 120,
+        "sp_defense": 60,
+        "speed": 116
+      },
+      "role": "近战物攻",
+      "tags": [
+        "physical"
+      ],
+      "evolves_from": null,
+      "evolves_to": [],
+      "range": 62,
+      "move_speed": 196,
+      "collision_radius": 13,
+      "ability": {
+        "name": "夸克充能",
+        "description": "图鉴特性。实战采用定位对应的自动技能。"
+      },
+      "ultimate": "灵魂冲击",
+      "ultimate_type": "妖精"
+    }
+  }
+}
